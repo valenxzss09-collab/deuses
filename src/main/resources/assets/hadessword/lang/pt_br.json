@@ -1,0 +1,14 @@
+{
+ "item.hadessword.hades_sword": "Espada de Hades",
+ "item.hadessword.hades_sword.tooltip": "As almas tentam escapar da lâmina...",
+ "menu.hadessword.title": "O que fazer com",
+ "menu.hadessword.explode": "Explodir (morte instantânea)",
+ "menu.hadessword.burn": "Queimar",
+ "menu.hadessword.launch": "Lançar ao céu",
+ "menu.hadessword.cancel": "Cancelar",
+ "item.hadessword.zeus_sword": "Espada de Zeus",
+ "item.hadessword.zeus_sword.tooltip": "O trovão obedece a quem a empunha.",
+ "item.hadessword.zeus_sword.channel": "Agachar + botão direito: Canalizar Energia",
+ "item.hadessword.zeus_sword.throw": "Botão direito (segurar): arremessar",
+ "entity.hadessword.zeus_sword": "Espada de Zeus"
+}

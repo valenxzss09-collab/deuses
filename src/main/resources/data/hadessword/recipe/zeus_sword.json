@@ -1,0 +1,1 @@
+{"type": "minecraft:crafting_shaped", "category": "equipment", "pattern": ["L", "N", "G"], "key": {"L": {"item": "minecraft:lightning_rod"}, "N": {"item": "minecraft:netherite_sword"}, "G": {"item": "minecraft:gold_block"}}, "result": {"id": "hadessword:zeus_sword", "count": 1}}

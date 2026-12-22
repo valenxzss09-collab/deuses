@@ -1,0 +1,29 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="hadessword"
+version="1.2.0"
+displayName="Espada de Hades"
+description="As espadas de Hades e Zeus."
+
+[[mixins]]
+config="hadessword.mixins.json"
+
+[[dependencies.hadessword]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.hadessword]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
+
+[[mixins]]
+config="zeus.mixins.json"

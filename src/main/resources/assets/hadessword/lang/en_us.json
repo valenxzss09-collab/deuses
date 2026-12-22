@@ -1,0 +1,14 @@
+{
+ "item.hadessword.hades_sword": "Sword of Hades",
+ "item.hadessword.hades_sword.tooltip": "Souls try to escape the blade...",
+ "menu.hadessword.title": "What to do with",
+ "menu.hadessword.explode": "Explode (instant kill)",
+ "menu.hadessword.burn": "Burn",
+ "menu.hadessword.launch": "Launch into the sky",
+ "menu.hadessword.cancel": "Cancel",
+ "item.hadessword.zeus_sword": "Sword of Zeus",
+ "item.hadessword.zeus_sword.tooltip": "Thunder obeys its wielder.",
+ "item.hadessword.zeus_sword.channel": "Sneak + right click: Channel Energy",
+ "item.hadessword.zeus_sword.throw": "Hold right click: throw",
+ "entity.hadessword.zeus_sword": "Sword of Zeus"
+}
